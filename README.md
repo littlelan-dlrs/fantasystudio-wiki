@@ -14,9 +14,9 @@ Please click the navigation bar on the left to explore more!
 
 > <font size="5">公告 Announcements</font>
 
-版本**2.0.0**已发布！（二周年快乐！更新关卡：北极星、造物主；新增周赛；重做UI界面）
+版本**2.1.0**已发布！（更新关卡：粒子艺术）
 
-Version 2.0.0 is now live! (Happy 2nd Anniversary! New levels: The Polaris, The Demiurge; Added Weekly Race; UI overhaul)
+Version 2.1.0 is now live! (New level: The Particle Arts)
 
 ![FantasyLine版本横幅](media\game_banner.png)
 
@@ -24,15 +24,15 @@ Version 2.0.0 is now live! (Happy 2nd Anniversary! New levels: The Polaris, The 
 
 Fantasy Studio（幻想工作室）是由爱玩音游的小蓝创立的舞线同人游戏工作室，由十余位舞线爱好者组成。
 
-Fantasy Line（简称FL）是由Fantasy Studio开发和运营的以《跳舞的线》为蓝本制作的同人饭制游戏。
+Fantasy Line（简称FL）是由爱玩音游的小蓝开发，Fantasy Studio测试和发行的以《跳舞的线》为蓝本制作的同人饭制游戏。
 其为纯原创型关卡合集，内部存放“爱玩音游的小蓝”的关卡。
 类似于原版舞线的玩法，玩家需要通过音乐节奏点击屏幕让线转弯，躲避障碍物收集钻石与皇冠并到达终点。
 
-Fantasy Studio is a fan-made Dance Line game studio founded by LittleLanDLRS, consisting of over a dozen Dance Line enthusiasts.
+Fantasy Studio is a fan-made Dance Line game studio founded by LittleLanDLRS, consisting of over a dozen Dancing Line enthusiasts.
 
-Fantasy Line (FL) is a fan-made rhythm game developed and operated by Fantasy Studio, inspired by Dance Line.
+Fantasy Line (FL) is a fan-made rhythm game developed by LittleLanDLRS, tested and operated by Fantasy Studio, inspired by Dancing Line.
 It is a collection of original levels, featuring levels created by LittleLanDLRS.
-Similar to the original Dance Line gameplay, players must tap to the rhythm of the music to turn the line, avoid obstacles, collect diamonds and crowns, and reach the finish line.
+Similar to the original Dancing Line gameplay, players must tap to the rhythm of the music to turn the line, avoid obstacles, collect diamonds and crowns, and reach the finish line.
 
 > <font size="5">从其他渠道了解更多 Learn More on Other Platforms</font>
 

@@ -12,7 +12,7 @@ This agreement is subject to periodic revisions. Please stay informed of the lat
 
 > II. Game Description
 
-The Game is a fan-made rhythm game inspired by Dance Line. The copyright of its original content (including but not limited to original level designs, original music, and original UI designs) belongs to Fantasy Studio. The copyright of the original game Dance Line belongs to Cheetah Mobile Games and Hainan Mini Max Technology Co., Ltd. The Game is non-commercial and does not belong to any profit-making individual or organization. Redistribution or sale of the Game in any form is strictly prohibited!
+The Game is a fan-made rhythm game inspired by Dancing Line. The copyright of its original content (including but not limited to original level designs, original music, and original UI designs) belongs to Fantasy Studio. The copyright of the original game Dancing Line belongs to Cheetah Mobile Games and Hainan Mini Max Technology Co., Ltd. The Game is non-commercial and does not belong to any profit-making individual or organization. Redistribution or sale of the Game in any form is strictly prohibited!
 
 > III. Privacy Protection
 

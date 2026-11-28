@@ -2,9 +2,9 @@
 
 > <font size="5">Fantasy Line最新版本下载</font>
 
-版本号：**2.0.0 (26200361)**
+版本号：**2.1.0 (26201031)**
 
-更新日期：2026年8月12日
+更新日期：2026年11月28日
 
 支持平台：Windows、安卓、iOS
 
@@ -12,11 +12,11 @@
 
 Please click the corresponding button below to download the installation package or visit the designated link.
 
-<a href="https://github.com/littlelan-dlrs/fl-download-packages/releases/download/FL-2.0.0-release/FantasyLine.2.0.0.Windows.release.zip" download style="background-color: #98c379; color: white; padding: 10px 20px; text-decoration: none; border-radius: 6px; display: inline-block; margin: 5px;">
+<a href="https://github.com/littlelan-dlrs/fl-download-packages/releases/download/FL-2.1.0-release/FantasyLine.2.1.0.Windows.release.zip" download style="background-color: #98c379; color: white; padding: 10px 20px; text-decoration: none; border-radius: 6px; display: inline-block; margin: 5px;">
   Fantasy Line for Windows (ZIP)
 </a>
 
-<a href="https://github.com/littlelan-dlrs/fl-download-packages/releases/download/FL-2.0.0-release/FantasyLine.2.0.0.Android.release.APK" download style="background-color: #98c379; color: white; padding: 10px 20px; text-decoration: none; border-radius: 6px; display: inline-block; margin: 5px;">
+<a href="https://github.com/littlelan-dlrs/fl-download-packages/releases/download/FL-2.1.0-release/FantasyLine.2.1.0.Android.release.APK" download style="background-color: #98c379; color: white; padding: 10px 20px; text-decoration: none; border-radius: 6px; display: inline-block; margin: 5px;">
   Fantasy Line for Android (APK)
 </a>
 
