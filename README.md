@@ -14,9 +14,9 @@ Please click the navigation bar on the left to explore more!
 
 > <font size="5">公告 Announcements</font>
 
-版本**2.1.0**已发布！（更新关卡：粒子艺术）
+版本**2.1.1**已发布！（新增邮箱验证；修复bug）
 
-Version 2.1.0 is now live! (New level: The Particle Arts)
+Version 2.1.1 is now live! (Added email verification; Fix bugs)
 
 ![FantasyLine版本横幅](media\game_banner.png)
 

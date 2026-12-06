@@ -1,6 +1,6 @@
 <font size="7" style="line-height: 1.2;">成就系统</font>
 
-**成就系统**于1.1.3版本加入游戏中。截至2.1.0版本，Fantasy Line中共有25个成就，其中有8个为隐藏成就。
+**成就系统**于1.1.3版本加入游戏中。截至最新版本，Fantasy Line中共有25个成就，其中有8个为隐藏成就。
 
 > <font size="5.5" style="line-height: 1.2;">成就列表</font>
 
