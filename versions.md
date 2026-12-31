@@ -1,6 +1,36 @@
+<style>
+  details {
+    margin-bottom: 16px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #eee;
+  }
+</style>
+
 <font size="7" style="line-height: 1.2;">版本更迭</font>
 
-> <font size="5">V2.1.1 (当前版本)</font>
+<details open>
+<summary><font size="5">2.2.0 (当前版本)</font></summary>
+
+*2026年12月31日 内容型更新*
+
+1. 新增元旦礼包：元旦当天登录领取奖励
+
+2. 重做邮箱验证功能：仅新注册玩家需验证邮箱
+
+3. 修改账号系统登录的密码位数限制
+
+4. 在主页面新增顶部公告文字，显示游戏公告
+
+5. 新增键盘游玩选项和Bug反馈、常见疑难解答入口
+
+6. 允许单击跳过开场界面
+
+7. 其他修复和更改
+
+</details>
+
+<details>
+<summary><font size="5">2.1.1</font></summary>
 
 *2026年12月6日 维护型更新*
 
@@ -16,7 +46,10 @@
 
 6. 其他修复和更改
 
-> <font size="5">V2.1.0</font>
+</details>
+
+<details>
+<summary><font size="5">2.1.0</font></summary>
 
 *2026年11月28日 内容型更新*
 
@@ -36,7 +69,10 @@
 
 8. 其他修复和更改
 
-> <font size="5">V2.0.0</font>
+</details>
+
+<details>
+<summary><font size="5">2.0.0</font></summary>
 
 *2026年8月12日 内容型更新*
 
@@ -64,13 +100,19 @@
 
 12. 其他修复和更改
 
-> <font size="5">V1.2.8.1</font>
+</details>
+
+<details>
+<summary><font size="5">1.2.8.1</font></summary>
 
 *2026年7月7日 维护型更新*
 
 1. 修复无尽挑战无法游玩的问题
 
-> <font size="5">V1.2.8</font>
+</details>
+
+<details>
+<summary><font size="5">1.2.8</font></summary>
 
 *2026年7月7日 维护型更新*
 
@@ -92,7 +134,10 @@
 
 9. 其他修复和更改
 
-> <font size="5">V1.2.7</font>
+</details>
+
+<details>
+<summary><font size="5">1.2.7</font></summary>
 
 *2026年4月4日 内容型更新*
 
@@ -112,13 +157,19 @@
 
 8. 其他修复和更改
 
-> <font size="5">V1.2.6.1</font>
+</details>
+
+<details>
+<summary><font size="5">1.2.6.1</font></summary>
 
 *2026年2月28日 维护型更新*
 
 1. 修复音符“五连抽”的bug
 
-> <font size="5">V1.2.6</font>
+</details>
+
+<details>
+<summary><font size="5">1.2.6</font></summary>
 
 *2026年2月28日 内容型更新*
 
@@ -142,7 +193,10 @@
 
 10. 修复其他一些已知bug
 
-> <font size="5">V1.2.5</font>
+</details>
+
+<details>
+<summary><font size="5">1.2.5</font></summary>
 
 *2026年2月23日 内容型更新*
 
@@ -166,7 +220,10 @@
 
 10. 修复一些已知bug
 
-> <font size="5">V1.2.2</font>
+</details>
+
+<details>
+<summary><font size="5">1.2.2</font></summary>
 
 *2025年10月6日 内容型更新*
 
@@ -184,7 +241,10 @@
 
 7. 修复其他一些已知bug
 
-> <font size="5">V1.2.1</font>
+</details>
+
+<details>
+<summary><font size="5">1.2.1</font></summary>
 
 *2025年8月17日 维护型更新*
 
@@ -202,7 +262,10 @@
 
 7. 修复其他一些已知bug
 
-> <font size="5">V1.2.0</font>
+</details>
+
+<details>
+<summary><font size="5">1.2.0</font></summary>
 
 *2025年8月12日 内容型更新*
 
@@ -218,7 +281,10 @@
 
 6. 修复其他一些已知bug
 
-> <font size="5">V1.1.7</font>
+</details>
+
+<details>
+<summary><font size="5">1.1.7</font></summary>
 
 *2025年5月25日 内容型更新*
 
@@ -234,7 +300,10 @@
 
 6. 修复其他一些已知bug
 
-> <font size="5">V1.1.5</font>
+</details>
+
+<details>
+<summary><font size="5">1.1.5</font></summary>
 
 *2025年4月5日 内容型更新*
 
@@ -250,7 +319,10 @@
 
 6. 修复其他一些已知bug
 
-> <font size="5">V1.1.4</font>
+</details>
+
+<details>
+<summary><font size="5">1.1.4</font></summary>
 
 *2025年2月15日 维护型更新*
 
@@ -266,7 +338,10 @@
 
 6. 修复其他一些已知bug
 
-> <font size="5">V1.1.3</font>
+</details>
+
+<details>
+<summary><font size="5">1.1.3</font></summary>
 
 *2025年1月30日 内容型更新*
 
@@ -284,7 +359,10 @@
 
 7. 修复其他一些已知bug
 
-> <font size="5">V1.1.2</font>
+</details>
+
+<details>
+<summary><font size="5">1.1.2</font></summary>
 
 *2024年12月22日 内容型更新*
 
@@ -300,7 +378,10 @@
 
 6. 修复其他一些已知bug
 
-> <font size="5">V1.1.0</font>
+</details>
+
+<details>
+<summary><font size="5">1.1.0</font></summary>
 
 *2024年10月7日 内容型更新*
 
@@ -320,7 +401,10 @@
 
 8. 移除中秋活动
 
-> <font size="5">V1.0.6</font>
+</details>
+
+<details>
+<summary><font size="5">1.0.6</font></summary>
 
 *2024年9月15日 内容型更新*
 
@@ -334,7 +418,10 @@
 
 5. 修复了一些关卡的出图bug
 
-> <font size="5">V1.0.4</font>
+</details>
+
+<details>
+<summary><font size="5">1.0.4</font></summary>
 
 *2024年8月28日 内容型更新*
 
@@ -350,7 +437,10 @@
 
 6. 修复其他已知bug，优化游戏细节
 
-> <font size="5">V1.0.3</font>
+</details>
+
+<details>
+<summary><font size="5">1.0.3</font></summary>
 
 *2024年8月23日 维护型更新*
 
@@ -362,7 +452,10 @@
 
 4. 修复其他已知bug，优化游戏细节
 
-> <font size="5">V1.0.2</font>
+</details>
+
+<details>
+<summary><font size="5">1.0.2</font></summary>
 
 *2024年8月19日 内容型更新*
 
@@ -378,7 +471,10 @@
 
 6. 修复其他已知bug，优化游戏细节
 
-> <font size="5">V1.0.1</font>
+</details>
+
+<details>
+<summary><font size="5">1.0.1</font></summary>
 
 *2024年8月16日 维护型更新*
 
@@ -388,10 +484,15 @@
 
 3. 修复其他已知bug
 
-> <font size="5">V1.0.0</font>
+</details>
+
+<details>
+<summary><font size="5">1.0.0</font></summary>
 
 *2024年8月12日 初始版本*
 
 1. 初始关卡：清明节、彩虹山、新·春
 
 2. 新游戏界面和服务器系统
+
+</details>

@@ -47,6 +47,18 @@
             padding-top: 90px !important;
         }
 
+        .app-nav {
+            top: 80px !important;
+            right: 20px;
+            z-index: 998;
+        }
+
+        @media (max-width: 600px) {
+            .app-nav {
+                top: 60px !important;
+            }
+        }
+
         @media (max-width: 600px) {
             #global-header {
                 height: 60px;
@@ -63,21 +75,49 @@
             }
         }
 
-        .sidebar .search {
-            margin-top: 10px;
+        .sidebar section.search {
+            margin-top: 0 !important;
+            padding-top: 0 !important;
         }
+
+            .sidebar section.search input {
+                margin-top: 0 !important;
+                height: 36px;
+                font-size: 15px;
+                padding: 6px 12px;
+                box-sizing: border-box;
+                width: 100%;
+            }
     </style>
 </head>
 <body>
     <div id="global-header">
-        FantasyStudio档案馆
+        <span id="site-title">FantasyStudio档案馆</span>
     </div>
+
+    <script>
+        function updateHeaderTitle() {
+            const titleEl = document.getElementById('site-title');
+            if (!titleEl) return;
+            if (window.location.pathname.startsWith('/en/') || window.location.hash.startsWith('#/en/')) {
+                titleEl.textContent = 'Fantasy Studio Wiki';
+            } else {
+                titleEl.textContent = 'FantasyStudio档案馆';
+            }
+        }
+        window.addEventListener('hashchange', updateHeaderTitle);
+        window.addEventListener('load', updateHeaderTitle);
+    </script>
+
     <div id="app"></div>
     <script>
         window.$docsify = {
             name: '',
             repo: '',
+            loadNavbar: true,
             loadSidebar: true,
+            relativePath: true,
+            navbarPreservePath: true,
             search: {
                 paths: 'auto',
                 placeholder: '搜索',
@@ -86,9 +126,9 @@
             }
         }
     </script>
-    <!-- Docsify v4 -->
-    <script src="//cdn.jsdelivr.net/npm/docsify@4"></script>
-    <script src="//cdn.jsdelivr.net/npm/docsify/lib/plugins/search.min.js"></script>
+    <!-- Docsify v5 -->
+    <script src="//cdn.jsdelivr.net/npm/docsify@5.1.0"></script>
+    <script src="//cdn.jsdelivr.net/npm/docsify@5/dist/plugins/search.min.js"></script>
     <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify/themes/bubble.css">
 </body>
 </html>

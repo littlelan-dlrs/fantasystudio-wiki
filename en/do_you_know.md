@@ -1,0 +1,88 @@
+<font size="7" style="line-height: 1.2;">Do You Know</font>
+
+**<font color="#ff0000">The following content may contain spoilers. It is recommended to explore on your own before viewing!</font>**
+
+> <font size="5" style="line-height: 1.2;">About Tips</font>
+
+When switching scenes, a tip is displayed at the bottom of the loading screen. Most tip content is humorous or references memes. The table below summarizes the tips in the game.
+
+| No. | Tip Content | Notes |
+|:---:|:---------------:|:----------:|
+| 1 | All members of Fantasy Studio thank you for playing! | None |
+| 2 | Come on! Everybody look at me! I announce something! I am a tip! | Meme (Original: 虎哥) |
+| 3 | H E L L O | Split characters of "你好" |
+| 4 | After playing Fantasy Line, don't forget to experience the original DL! | None |
+| 5 | 前轱辘不转后轱辘转思密达！听不懂思密达！ | Meme (Original: 光头强) |
+| 6 | Hurry up and try LakeLine! | LakeStudio is a partner of FantasyStudio |
+| 7 | Is this a tip? So it is. Is it really a tip? So it is. | None |
+| 8 | Follow the music and click to complete the game faster! | None |
+| 9 | You can find this game on the DLRS official website! | None |
+| 10 | tip: tip: tip: tip: tip: tip: tip: tip: tip: tip | Infinite loop |
+| 11 | Twinkle Twinkle Blue Crystal | "Blue" refers to the lead developer, LittleLan |
+| 12 | qit | Mirror of "tip" |
+| 13 | Go to Weekly Race and compete with other players! | None |
+| 14 | The data here shows an error. Let's hide it! | Meme (Original: 幻影の刄) |
+| 15 | The studio members' 1st Anniversary group photo is actually made up of cubes | None |
+| 16 | Wear headphones for the best gaming experience! | None |
+| 17 | There's one person coming…… | Meme (Original: 刘华强) |
+| 18 | Let me guess, you should be reading this tip now | None |
+| 19 | Challenge: don't look here…… Haha, you lost! | None |
+| 20 | public void Start() { Debug.Log("tip"); } | A common line of C# code in Unity |
+| 21 | This game is developed using the Unity engine. | None |
+| 22 | You don't have any friends? Then I'm your friend now. | None |
+| 23 | You're right, but Fantasy Line is a... I forgot the rest. | Meme (Original: Genshin Impact player) |
+| 24 | I like you. | None |
+| 25 | You can sync data in the options to avoid data loss. | None |
+| 26 | Try playing Endless Challenge and test your endurance! | None |
+| 27 | When three people walk together, there must be one among them who can be my teacher. | From the Analects of Confucius |
+| 28 | August 12th is Fantasy Line's birthday! | None |
+| 29 | Actually, the main developer was in 1st year of middle school when making this game. | None |
+| 30 | Most of the production team members are middle school students! | None |
+| 31 | 巴山楚水凄凉地，Q=cmΔt | None |
+| 32 | 忽如一夜春风来，F浮=ρ液gV排 | None |
+| 33 | All levels in this game are completely original, none are collected from elsewhere! | None |
+| 34 | The Perfect judgment window for weekly challenges is [-60ms, 60ms]. | None |
+| 35 | Emmm…… when you get 1 "Great" in the Weekly Race…… | None |
+| 36 | Welcome to visit our official website! | None |
+
+> <font size="5" style="line-height: 1.2;">Special Designs of Some Levels</font>
+
+1. "The Ronin" is the first level for which LittleLan designed sound effects. The sound effects appear in the sword-swinging scene in the middle section.
+
+2. "The Empty World" and "The Physics" have two routes (two endings).
+
+3. In the thank-you letter in the ending easter egg of "The 1st Anniversary", the Simplified Chinese version was written by LittleLan, and the English version was written by DRWinterovo.
+
+4. The language of the text at the ending of "The Polaris" changes with the game language.
+
+5. The second half scene of "The Demiurge" is a scene the author saw in a dream; the author immediately built the scene after getting up the next day.
+
+> <font size="5" style="line-height: 1.2;">About Prices</font>
+
+1. After the Note system was added, all levels (except the beginner level) require Notes to unlock. "The 1st Anniversary" and "The Polaris" cost 2500 Notes to unlock because of their commemorative significance.
+
+2. In the version where the Note system was first added, when switching levels, the unlock price of "The Preface" and "Coming Soon" was displayed as "-1 Notes".
+
+3. The unlock price of a level is determined by the level's popularity and quality.
+
+4. The unlock prices of all skins and levels were uniformly adjusted in version 2.0.0, with an overall price increase.
+
+> <font size="5" style="line-height: 1.2;">About Lucky Cards</font>
+
+1. The early Lucky Card "Five-Draw" had a bug: it could be drawn even when the number of Notes was insufficient, causing the Note count to become negative.
+
+2. When all skins and levels are unlocked, the chance of drawing a skin or level from a Lucky Card becomes "Thank you for participating".
+
+> <font size="5" style="line-height: 1.2;">About the Language System</font>
+
+1. The English and Japanese versions of the content in "诗笺" are both generated by AI.
+
+2. One of the language options is "Chinese (Spoof)", similar to the "草体中文" in Dancing Line: Community Edition, mainly for humor and memes.
+
+> <font size="5" style="line-height: 1.2;">About Events</font>
+
+1. The "Mooncake Collecting" event appeared in both the 2024 and 2025 Mid-Autumn Festivals, and only the positions of the five mooncakes were changed; the rewards and event interface did not change much.
+
+2. The 2nd Anniversary version planned to add a "2nd Anniversary Tower Climbing Event", but the update was later canceled due to internal plan changes, and "The Polaris" was changed to be unlockable only with Notes.
+
+3. In the original Challenge Mode, a single tap could trigger two guide boxes at the same time, making "All Perfect" extremely difficult. This bug was fixed in the current Weekly Race.

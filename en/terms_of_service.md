@@ -1,6 +1,6 @@
 <font size="7" style="line-height: 1.2;">Fantasy Line Terms of Service</font>
 
-Last Revised: March 2026
+*Last Revised: March 2026*
 
 > I. General Provisions
 
