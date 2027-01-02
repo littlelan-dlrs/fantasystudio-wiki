@@ -53,28 +53,6 @@
             z-index: 998;
         }
 
-        @media (max-width: 600px) {
-            .app-nav {
-                top: 60px !important;
-            }
-        }
-
-        @media (max-width: 600px) {
-            #global-header {
-                height: 60px;
-                font-size: 20px;
-            }
-
-            #app {
-                margin-top: 60px;
-            }
-
-            .sidebar {
-                margin-top: 60px !important;
-                height: calc(100vh - 60px) !important;
-            }
-        }
-
         .sidebar section.search {
             margin-top: 0 !important;
             padding-top: 0 !important;
@@ -88,9 +66,44 @@
                 box-sizing: border-box;
                 width: 100%;
             }
+
+        @media (max-width: 768px) {
+            .app-nav {
+                top: 60px !important;
+                right: 10px;
+            }
+
+            #global-header {
+                height: 60px;
+                font-size: 20px;
+            }
+
+            #app {
+                margin-top: 60px;
+            }
+
+            .sidebar {
+                margin-top: 60px !important;
+                height: calc(100vh - 60px) !important;
+                top: 0 !important;
+                left: -260px !important;
+                width: 260px;
+                transition: left 0.3s ease;
+            }
+
+                /* 只认 Docsify v5 的 .show 类，不再用 body:not(.close) 强行钉死 */
+                .sidebar.show {
+                    left: 0 !important;
+                }
+
+            .sidebar-toggle {
+                z-index: 1001 !important;
+                top: 60px !important;
+            }
+        }
     </style>
 </head>
-<body>
+<body class="sidebar-toggle-hamburger">
     <div id="global-header">
         <span id="site-title">FantasyStudio档案馆</span>
     </div>

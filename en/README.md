@@ -8,9 +8,9 @@ Please click the navigation bar on the left to explore more!
 
 > <font size="5">Announcements</font>
 
-Happy New Year! Version **2.2.0** has been released! (Redo email verification; add game news; fix bugs)
+Version **2.2.0** has been released! (Redo email verification; add game announcements; fix bugs)
 
-![FantasyLine版本横幅](..\media\game_banner.png)
+![Fantasy Line Banner](..\media\game_banner.png)
 
 > <font size="5">About Us</font>
 
