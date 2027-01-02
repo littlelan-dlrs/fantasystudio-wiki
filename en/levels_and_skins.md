@@ -31,10 +31,11 @@ As of the latest version, Fantasy Line has 17 playable levels, all of which are 
 
 | No. | Level Name | Event Name | Award |
 |:--:|:------:|:----------:|:----:|
-| 1 | The Clock Paradox | BFLS 2024 | Recommended Level |
-| 2 | The Ronin | BFLS 2024 | Recommended Level |
-| 3 | The Vinicunca | BFLS 2023 | Recommended Level |
-| 4 | The Fate | BFLS 2022 | 15th Place |
+| 1 | The Physics | BFLS 2026 | Recommended Level |
+| 2 | The Clock Paradox | BFLS 2024 | Recommended Level |
+| 3 | The Ronin | BFLS 2024 | Recommended Level |
+| 4 | The Vinicunca | BFLS 2023 | Recommended Level |
+| 5 | The Fate | BFLS 2022 | 15th Place |
 
 <font size="5">About Difficulty Tiers</font>
 
